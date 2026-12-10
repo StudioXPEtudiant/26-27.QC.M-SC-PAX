@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://c1ysmv0fpn62q"]
+
+[ext_resource type="Texture2D" uid="uid://dcxxfce202p8v" path="res://dirt.png" id="1_0e48y"]
+[ext_resource type="Texture2D" uid="uid://caudi1vsdkfvv" path="res://Vraies Créatures de l'Ombre _ r_ShadowSlave.jpeg" id="2_epypp"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_vcbq3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vcbq3"]
+
+[node name="Node2D" type="Node2D" unique_id=595812020]
+material = SubResource("CanvasItemMaterial_vcbq3")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1846628057]
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1846876693]
+position = Vector2(480, 597)
+scale = Vector2(1.5225236, 1.5195311)
+texture = ExtResource("1_0e48y")
+
+[node name="Sprite2D2" type="Sprite2D" parent="StaticBody2D" unique_id=1883127178]
+position = Vector2(314, 595)
+scale = Vector2(1.5225236, 1.5195311)
+texture = ExtResource("1_0e48y")
+
+[node name="Sprite2D3" type="Sprite2D" parent="StaticBody2D" unique_id=1641086122]
+position = Vector2(135, 595)
+scale = Vector2(1.5225236, 1.5195311)
+texture = ExtResource("1_0e48y")
+
+[node name="Sprite2D4" type="Sprite2D" parent="StaticBody2D" unique_id=1746729644]
+position = Vector2(241.99998, 598)
+scale = Vector2(1.5225236, 1.5195311)
+texture = ExtResource("1_0e48y")
+
+[node name="Sprite2D5" type="Sprite2D" parent="StaticBody2D" unique_id=1036058219]
+position = Vector2(375, 595)
+scale = Vector2(1.5225236, 1.5195311)
+texture = ExtResource("1_0e48y")
+
+[node name="Sprite2D6" type="Sprite2D" parent="StaticBody2D" unique_id=902339617]
+position = Vector2(41.00003, 589)
+scale = Vector2(1.5225236, 1.5195311)
+texture = ExtResource("1_0e48y")
+
+[node name="Sprite2D7" type="Sprite2D" parent="StaticBody2D" unique_id=565232499]
+position = Vector2(582.00006, 599)
+scale = Vector2(1.5225236, 1.5195311)
+texture = ExtResource("1_0e48y")
+
+[node name="Sprite2D8" type="Sprite2D" parent="StaticBody2D" unique_id=1978219399]
+position = Vector2(687.00006, 595)
+scale = Vector2(1.5225236, 1.5195311)
+texture = ExtResource("1_0e48y")
+
+[node name="Sprite2D9" type="Sprite2D" parent="StaticBody2D" unique_id=1106432197]
+position = Vector2(782, 597)
+scale = Vector2(1.5225236, 1.5195311)
+texture = ExtResource("1_0e48y")
+
+[node name="Sprite2D10" type="Sprite2D" parent="StaticBody2D" unique_id=1401897395]
+position = Vector2(882.00006, 593)
+scale = Vector2(1.5225236, 1.5195311)
+texture = ExtResource("1_0e48y")
+
+[node name="Sprite2D11" type="Sprite2D" parent="StaticBody2D" unique_id=345639702]
+position = Vector2(987.99994, 592)
+scale = Vector2(1.5225236, 1.5195311)
+texture = ExtResource("1_0e48y")
+
+[node name="Sprite2D12" type="Sprite2D" parent="StaticBody2D" unique_id=1217563742]
+position = Vector2(1094, 591)
+scale = Vector2(1.5225236, 1.5195311)
+texture = ExtResource("1_0e48y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=32621975]
+shape = SubResource("RectangleShape2D_vcbq3")
+
+[node name="VraiesCréaturesDeL\'ombreRShadowSlave" type="Sprite2D" parent="." unique_id=1209959974]
+position = Vector2(108.00012, 451)
+scale = Vector2(0.39285716, 0.33608702)
+texture = ExtResource("2_epypp")
